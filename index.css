@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-script: "Pinyon Script", "Alex Brush", cursive;
+  --font-brush: "Alex Brush", "Pinyon Script", cursive;
+
+  --color-warm-ivory: #FFFDF9;
+  --color-soft-blush: #E8CFC9;
+  --color-blush-light: #F7EDE9;
+  --color-dusty-rose: #C89088;
+  --color-dusty-rose-dark: #A86F67;
+  --color-deep-espresso: #24201F;
+  --color-espresso-light: #4A4341;
+  --color-muted-stone: #8C827E;
+
+  --color-accent-cherry: #B9474F;
+  --color-accent-butter: #F3D982;
+  --color-accent-blue: #BFD6DF;
+  --color-accent-sage: #B8C5B0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-warm-ivory);
+  color: var(--color-deep-espresso);
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-script-accent {
+  font-family: "Pinyon Script", cursive;
+}
+
+.font-cursive-script {
+  font-family: "Great Vibes", "Dancing Script", "Alex Brush", cursive;
+}
+
+.font-brush-accent {
+  font-family: "Alex Brush", cursive;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8CFC9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C89088;
+}
+
