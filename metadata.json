@@ -1,0 +1,6 @@
+{
+  "name": "Nails by Love_e — Nail Atelier & Visual Lookbook",
+  "description": "Nails by Love_e: Handcrafted luxury press-on sets, editorial nail lookbooks, interactive Instagram mockup feed, and color universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
